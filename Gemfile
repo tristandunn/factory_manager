@@ -11,12 +11,12 @@ group :development, :test do
   gem "ostruct",             "0.6.3"
   gem "rake",                "13.4.2"
   gem "rspec",               "3.13.2"
-  gem "rubocop",             "1.92.3"
+  gem "rubocop",             "1.93.0"
   gem "rubocop-factory_bot", "2.28.0"
   gem "rubocop-performance", "1.27.0"
   gem "rubocop-rake",        "0.7.1"
-  gem "rubocop-rspec",       "3.10.2"
+  gem "rubocop-rspec",       "3.11.0"
   gem "simplecov-console",   "0.9.5", require: false
   gem "sqlite3",             "2.10.2"
-  gem "yard",                "0.9.45"
+  gem "yard",                "0.9.46"
 end
