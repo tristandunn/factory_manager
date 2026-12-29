@@ -17,6 +17,6 @@ group :development, :test do
   gem "rubocop-rake",        "0.7.1"
   gem "rubocop-rspec",       "3.11.0"
   gem "simplecov-console",   "0.9.5", require: false
-  gem "sqlite3",             "2.10.2"
-  gem "yard",                "0.9.46"
+  gem "sqlite3",             "2.12.0"
+  gem "yard",                "0.9.49"
 end
