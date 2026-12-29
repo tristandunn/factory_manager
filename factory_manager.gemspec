@@ -15,7 +15,7 @@ Gem::Specification.new do |s|
   s.files        = Dir["lib/**/*"].to_a
   s.require_path = "lib"
 
-  s.required_ruby_version = ">= 3.3"
+  s.required_ruby_version = ">= 3.4"
 
   s.add_dependency "factory_bot", ">= 5"
 end

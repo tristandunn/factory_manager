@@ -123,8 +123,8 @@ describe FactoryManager::Generator do
       end
     end
 
-    def build(&block)
-      described_class.new(strategy: :build).generate(&block)
+    def build(&)
+      described_class.new(strategy: :build).generate(&)
     end
   end
 
@@ -272,8 +272,8 @@ describe FactoryManager::Generator do
       end
     end
 
-    def create(&block)
-      described_class.new(strategy: :create).generate(&block)
+    def create(&)
+      described_class.new(strategy: :create).generate(&)
     end
   end
 end

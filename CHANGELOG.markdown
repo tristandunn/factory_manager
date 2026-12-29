@@ -2,8 +2,9 @@
 
 ## Unreleased
 
+* Add support for Ruby 4.0 and 4.1.
 * Update development dependencies.
-* Remove support for Ruby 3.2.
+* Remove support for Ruby 3.2 and 3.3.
 
 ## 0.5.0 — June 10th, 2025
 
